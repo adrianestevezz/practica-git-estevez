@@ -1,7 +1,8 @@
-git status
-git add README.md
-git status
-git commit -m "docs: añade README inicial"
+# Práctica Git
+
+Calculadora de prácticas mantenida por el equipo.
+
+Autor: Adrián Estévez Blanco
 
 ## Convenciones
 
