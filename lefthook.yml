@@ -17,3 +17,8 @@ pre-commit:
 
     - name: build
       run: npm run build
+
+commit-msg:
+  jobs:
+    - name: commitlint
+      run: npx commitlint --edit {1}
