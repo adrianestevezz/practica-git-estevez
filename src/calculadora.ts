@@ -16,3 +16,7 @@ export function dividir(a: number, b: number): number {
 export function multiplicar(a: number, b: number): number {
   return a * b;
 }
+
+export function resto(a: number, b: number): number {
+  return a % b;
+}
