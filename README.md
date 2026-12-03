@@ -1,6 +1,6 @@
 # Práctica Git
 
-Calculadora en TypeScript para practicar Git.
+Calculadora de prácticas mantenida por el equipo.
 
 Autor: Adrián Estévez Blanco
 
