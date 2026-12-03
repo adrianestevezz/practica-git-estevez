@@ -1,0 +1,35 @@
+{
+  "name": "practica-git-estevez",
+  "version": "1.0.0",
+  "description": "git status git add README.md git status git commit -m \"docs: añade README inicial\"",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo Sin tests",
+    "build": "tsc",
+    "lint": "eslint .",
+    "prepare": "lefthook install"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/adrianestevezz/practica-git-estevez.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/adrianestevezz/practica-git-estevez/issues"
+  },
+  "homepage": "https://github.com/adrianestevezz/practica-git-estevez#readme",
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.16.0",
+    "lefthook": "^2.2.4",
+    "prettier": "^3.10.2",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.74.0"
+  },
+  "allowScripts": {
+    "lefthook@2.2.4": true
+  }
+}
